@@ -16,10 +16,10 @@
 I build production systems end to end — privacy-first backends, RAG assistants, and
 interpretable models that explain their reasoning instead of hiding it.
 
-- 🏗️ **Full-Stack Engineer at Haven Ecosystems** — Node.js + PostgreSQL backend for a privacy-first signal routing platform.
+- 🏗️ **Full-Stack Engineer** — Node.js + PostgreSQL backend platform.
 - 🤖 Previously built a **RAG customer assistant** on Llama 3 / Ollama for Lemmer Spray Systems.
 - 📊 Before that, **business intelligence** for private healthcare clients at SYBYL, Nairobi.
-- 🎓 **BSc (Hons) Computer Science, First Class** — Aston University, Birmingham.
+- 🎓 **BSc (Hons) Computer Science** — Aston University, Birmingham.
 - 🧭 My thesis clustered UK constituencies with **Self-Organizing Maps** to explain voting behaviour.
 
 ---
